@@ -4,7 +4,7 @@ I build **offline-first, low-spec friendly desktop tools** and **local AI applic
 
 ---
 
-### 📦 Featured Applications (12 Public Projects)
+### 📦 Featured Applications (13 Public Projects)
 
 #### 🎵 Audio, Video & Text Studio
 | Project | Stack | Description |
@@ -14,6 +14,7 @@ I build **offline-first, low-spec friendly desktop tools** and **local AI applic
 | **[split_video](https://github.com/p78349-crypto/split_video)** | `Python` · `PyQt6` | Lightweight Windows video editor with range cutting, clip reordering, multi-track audio & narration recording, and Whisper subtitles. |
 | **[Subtitle_Editing](https://github.com/p78349-crypto/Subtitle_Editing)** | `Python` | Lightweight Windows GUI for editing and formatting subtitles & scripts with live preview, 15 languages, and 5 rounded themes. |
 | **[AutomaticallyAdjustText](https://github.com/p78349-crypto/AutomaticallyAdjustText)** | `Python` | Windows GUI for formatting scripts into natural breath-paced segments for AI TTS with live preview. |
+| **[MediaTimeline_GUI](https://github.com/p78349-crypto/MediaTimeline_GUI)** | `Python` · `ONNX` | Offline Windows analyzer that classifies speech, music, events, and silence, then exports SDH subtitles, speaker ranges, chapter data, and pipeline metadata. **v0.0.1**. |
 
 #### 🛠 CAD, Security & System Utilities
 | Project | Stack | Description |
