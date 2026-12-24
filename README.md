@@ -1,4 +1,4 @@
-## Hi there, I'm p78349-crypto 👋
+## Hi there, I'm LocalForgeLab 👋
 
 I build **offline-first, low-spec friendly desktop tools** and **local AI applications** for Windows, designed to run reliably on CPU while scaling with optional GPU acceleration.
 
